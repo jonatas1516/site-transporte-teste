@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>App Transporte</title>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial;
+        background-color: #222;
+        color: #333; /* baixo contraste */
+      }
+
+      /* mapa ocupa tudo sem organização */
+      #mapa {
+        width: 100%;
+        height: 60vh;
+        filter: grayscale(80%); /* dificulta visualização */
+      }
+
+      /* botões pequenos e difíceis de clicar */
+      .botoes {
+        display: flex;
+        justify-content: space-around;
+        margin-top: 5px;
+      }
+
+      button {
+        font-size: 8px; /* muito pequeno */
+        padding: 2px;
+        background-color: #555;
+        color: #666; /* contraste ruim */
+        border: none;
+      }
+
+      /* texto confuso */
+      .menu {
+        font-size: 10px;
+        text-align: center;
+        margin-top: 10px;
+      }
+
+      /* elementos sobrepostos */
+      .caixa {
+        position: absolute;
+        top: 50px;
+        left: 10px;
+        background: #444;
+        color: #555;
+        padding: 5px;
+        width: 120px;
+        opacity: 0.7;
+      }
+
+      /* input ruim */
+      input {
+        width: 80%;
+        font-size: 9px;
+        background: #333;
+        color: #444;
+        border: 1px solid #555;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- mapa sem controles adequados -->
+    <iframe
+      id="mapa"
+      src="https://maps.google.com/maps?q=sao%20paulo&t=&z=13&ie=UTF8&iwloc=&output=embed"
+    >
+    </iframe>
+
+    <!-- caixa sobreposta -->
+    <div class="caixa">
+      <p>Escolha algo:</p>
+      <input placeholder="Digite aqui" />
+    </div>
+
+    <!-- botões ruins -->
+    <div class="botoes">
+      <button>Ir</button>
+      <button>Voltar</button>
+      <button>Ok</button>
+    </div>
+
+    <!-- navegação confusa -->
+    <div class="menu">
+      <p style="color: white; font-size: x-large">
+        Não está claro o que acontece
+      </p>
+      <a style="color: white; font-size: x-large" href="./indexc.html"
+        >Corrigir</a
+      >
+    </div>
+  </body>
+</html>
